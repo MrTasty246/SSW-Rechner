@@ -1,0 +1,522 @@
+[
+  {
+    "week": 1,
+    "text": "Beginn der rechnerischen Schwangerschaft; noch kein Embryo vorhanden.",
+    "length_cm": null,
+    "length_type": "SSL",
+    "weight_g": null,
+    "object_image": "object-poppy.png",
+    "comparison": {
+      "label": "Mohnsamen",
+      "length_cm": null,
+      "note": "Dekorativ, kein Größenvergleich"
+    }
+  },
+  {
+    "week": 2,
+    "text": "Die Eizelle reift heran; der Eisprung steht bevor.",
+    "length_cm": null,
+    "length_type": "SSL",
+    "weight_g": null,
+    "object_image": "object-rice.png",
+    "comparison": {
+      "label": "Reiskorn",
+      "length_cm": null,
+      "note": "Dekorativ, kein Größenvergleich"
+    }
+  },
+  {
+    "week": 3,
+    "text": "Nach der Befruchtung beginnt die Zellteilung.",
+    "length_cm": null,
+    "length_type": "SSL",
+    "weight_g": null,
+    "object_image": "object-sesame.png",
+    "comparison": {
+      "label": "Sesamkorn",
+      "length_cm": null,
+      "note": "Dekorativ, kein Größenvergleich"
+    }
+  },
+  {
+    "week": 4,
+    "text": "Die Blastozyste nistet sich in die Gebärmutter ein.",
+    "length_cm": null,
+    "length_type": "SSL",
+    "weight_g": null,
+    "object_image": "object-bead.png",
+    "comparison": {
+      "label": "Perle",
+      "length_cm": null,
+      "note": "Dekorativ, kein Größenvergleich"
+    }
+  },
+  {
+    "week": 5,
+    "text": "Neuralrohr und frühe Herzanlage entwickeln sich.",
+    "length_cm": null,
+    "length_type": "SSL",
+    "weight_g": null,
+    "object_image": "object-needle.png",
+    "comparison": {
+      "label": "Nähnadel",
+      "length_cm": null,
+      "note": "Dekorativ, kein Größenvergleich"
+    }
+  },
+  {
+    "week": 6,
+    "text": "Die Herzanlage zeigt rhythmische Aktivität; Gliedmaßenknospen entstehen.",
+    "length_cm": null,
+    "length_type": "SSL",
+    "weight_g": null,
+    "object_image": "object-button.png",
+    "comparison": {
+      "label": "Knopf",
+      "length_cm": null,
+      "note": "Dekorativ, kein Größenvergleich"
+    }
+  },
+  {
+    "week": 7,
+    "text": "Gehirn und Gesichtsanlagen entwickeln sich weiter.",
+    "length_cm": null,
+    "length_type": "SSL",
+    "weight_g": null,
+    "object_image": "object-clip.png",
+    "comparison": {
+      "label": "Büroklammer",
+      "length_cm": null,
+      "note": "Dekorativ, kein Größenvergleich"
+    }
+  },
+  {
+    "week": 8,
+    "text": "Augen, Ohren sowie Finger- und Zehenanlagen werden deutlicher.",
+    "length_cm": 1.6,
+    "length_type": "SSL",
+    "weight_g": 1,
+    "object_image": "object-brick.png",
+    "comparison": {
+      "label": "Klemmbaustein",
+      "length_cm": 3.18,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 9,
+    "text": "Kopf und Gliedmaßen entwickeln sich weiter.",
+    "length_cm": 2.3,
+    "length_type": "SSL",
+    "weight_g": 2,
+    "object_image": "object-euro2.png",
+    "comparison": {
+      "label": "2-Euro-Münze",
+      "length_cm": 2.575,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 10,
+    "text": "Finger und Zehen trennen sich; äußere Ohren entstehen.",
+    "length_cm": 3.1,
+    "length_type": "SSL",
+    "weight_g": 4,
+    "object_image": "object-brick.png",
+    "comparison": {
+      "label": "Klemmbaustein",
+      "length_cm": 3.18,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 11,
+    "text": "Bewegungen von Händen und Mund werden möglich.",
+    "length_cm": 4.1,
+    "length_type": "SSL",
+    "weight_g": 7,
+    "object_image": "object-pingpong.png",
+    "comparison": {
+      "label": "Tischtennisball",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 12,
+    "text": "Wesentliche Organanlagen sind vorhanden und reifen weiter.",
+    "length_cm": 5.4,
+    "length_type": "SSL",
+    "weight_g": 14,
+    "object_image": "object-credit.png",
+    "comparison": {
+      "label": "Bankkarte",
+      "length_cm": 8.56,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 13,
+    "text": "Die Körperproportionen verändern sich.",
+    "length_cm": 7.4,
+    "length_type": "SSL",
+    "weight_g": 23,
+    "object_image": "object-card.png",
+    "comparison": {
+      "label": "Spielkarte",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 14,
+    "text": "Kopfbewegungen werden möglich; feine Behaarung beginnt.",
+    "length_cm": 8.7,
+    "length_type": "SSL",
+    "weight_g": 43,
+    "object_image": "object-credit.png",
+    "comparison": {
+      "label": "Bankkarte",
+      "length_cm": 8.56,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 15,
+    "text": "Schlucken und Bewegungen werden geübt.",
+    "length_cm": 10.1,
+    "length_type": "SSL",
+    "weight_g": 70,
+    "object_image": "object-a5.png",
+    "comparison": {
+      "label": "DIN-A5-Blatt",
+      "length_cm": 14.8,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 16,
+    "text": "Gesichtsmuskeln entwickeln sich weiter.",
+    "length_cm": 11.6,
+    "length_type": "SSL",
+    "weight_g": 100,
+    "object_image": "object-disc.png",
+    "comparison": {
+      "label": "CD",
+      "length_cm": 12,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 17,
+    "text": "Fettgewebe beginnt sich aufzubauen.",
+    "length_cm": 13,
+    "length_type": "SSL",
+    "weight_g": 140,
+    "object_image": "object-banknote50.png",
+    "comparison": {
+      "label": "50-Euro-Banknote",
+      "length_cm": 14,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 18,
+    "text": "Gehör und feine Körperbehaarung entwickeln sich.",
+    "length_cm": 14.2,
+    "length_type": "SSL",
+    "weight_g": 190,
+    "object_image": "object-banknote50.png",
+    "comparison": {
+      "label": "50-Euro-Banknote",
+      "length_cm": 14,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 19,
+    "text": "Bewegungen werden kräftiger.",
+    "length_cm": 15.3,
+    "length_type": "SSL",
+    "weight_g": 240,
+    "object_image": "object-banknote50.png",
+    "comparison": {
+      "label": "50-Euro-Banknote",
+      "length_cm": 14,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 20,
+    "text": "Bewegungen können zunehmend spürbar werden.",
+    "length_cm": 25.6,
+    "length_type": "SFL",
+    "weight_g": 300,
+    "object_image": "object-ruler20.png",
+    "comparison": {
+      "label": "Lineal",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 21,
+    "text": "Arme und Beine bewegen sich koordinierter.",
+    "length_cm": 26.7,
+    "length_type": "SFL",
+    "weight_g": 360,
+    "object_image": "object-plate.png",
+    "comparison": {
+      "label": "Teller",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 22,
+    "text": "Greifbewegungen werden ausgeprägter.",
+    "length_cm": 27.8,
+    "length_type": "SFL",
+    "weight_g": 430,
+    "object_image": "object-plate.png",
+    "comparison": {
+      "label": "Teller",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 23,
+    "text": "Die Lunge reift weiter; Fettreserven nehmen zu.",
+    "length_cm": 28.9,
+    "length_type": "SFL",
+    "weight_g": 501,
+    "object_image": "object-a4.png",
+    "comparison": {
+      "label": "DIN-A4-Blatt",
+      "length_cm": 29.7,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 24,
+    "text": "Die Lunge bildet weitere Atemstrukturen.",
+    "length_cm": 30,
+    "length_type": "SFL",
+    "weight_g": 600,
+    "object_image": "object-ruler30.png",
+    "comparison": {
+      "label": "30-cm-Lineal",
+      "length_cm": 30,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 25,
+    "text": "Nervensystem und Fettgewebe entwickeln sich weiter.",
+    "length_cm": 34.6,
+    "length_type": "SFL",
+    "weight_g": 660,
+    "object_image": "object-pizza.png",
+    "comparison": {
+      "label": "Pizzakarton",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 26,
+    "text": "Die Lunge bildet zunehmend Surfactant.",
+    "length_cm": 35.6,
+    "length_type": "SFL",
+    "weight_g": 760,
+    "object_image": "object-pizza.png",
+    "comparison": {
+      "label": "Pizzakarton",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 27,
+    "text": "Die Augen können sich öffnen.",
+    "length_cm": 36.6,
+    "length_type": "SFL",
+    "weight_g": 875,
+    "object_image": "object-cushion.png",
+    "comparison": {
+      "label": "Kissen",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 28,
+    "text": "Reaktionen auf Reize werden deutlicher.",
+    "length_cm": 37.6,
+    "length_type": "SFL",
+    "weight_g": 1000,
+    "object_image": "object-bowling.png",
+    "comparison": {
+      "label": "Bowling-Pin",
+      "length_cm": 38.1,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 29,
+    "text": "Gehirn und Muskulatur reifen weiter.",
+    "length_cm": 38.6,
+    "length_type": "SFL",
+    "weight_g": 1200,
+    "object_image": "object-cushion.png",
+    "comparison": {
+      "label": "Kissen",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 30,
+    "text": "Das Gehirn wächst schnell.",
+    "length_cm": 39.9,
+    "length_type": "SFL",
+    "weight_g": 1300,
+    "object_image": "object-ruler45.png",
+    "comparison": {
+      "label": "Lineal",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 31,
+    "text": "Schlaf- und Wachphasen werden deutlicher.",
+    "length_cm": 41.1,
+    "length_type": "SFL",
+    "weight_g": 1500,
+    "object_image": "object-keyboard.png",
+    "comparison": {
+      "label": "Tastatur",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 32,
+    "text": "Gehirn und Lunge entwickeln sich weiter.",
+    "length_cm": 42.4,
+    "length_type": "SFL",
+    "weight_g": 1700,
+    "object_image": "object-a3.png",
+    "comparison": {
+      "label": "DIN-A3-Blatt",
+      "length_cm": 42,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 33,
+    "text": "Knochen härten aus; Schädelknochen bleiben beweglich.",
+    "length_cm": 43.7,
+    "length_type": "SFL",
+    "weight_g": 1900,
+    "object_image": "object-cushion.png",
+    "comparison": {
+      "label": "Kissen",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 34,
+    "text": "Fettreserven nehmen zu; Käseschmiere schützt die Haut.",
+    "length_cm": 45,
+    "length_type": "SFL",
+    "weight_g": 2100,
+    "object_image": "object-cushion.png",
+    "comparison": {
+      "label": "Kissen",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 35,
+    "text": "Das Kind nimmt deutlich an Gewicht zu.",
+    "length_cm": 46.2,
+    "length_type": "SFL",
+    "weight_g": 2400,
+    "object_image": "object-rugby.png",
+    "comparison": {
+      "label": "Rugbyball",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 36,
+    "text": "Die Lunge reift weiter; Lanugohaare gehen zurück.",
+    "length_cm": 47.4,
+    "length_type": "SFL",
+    "weight_g": 2600,
+    "object_image": "object-cushion.png",
+    "comparison": {
+      "label": "Kissen",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 37,
+    "text": "Organe sind weit entwickelt; Gewichtszunahme setzt sich fort.",
+    "length_cm": 48.6,
+    "length_type": "SFL",
+    "weight_g": 2900,
+    "object_image": "object-rugby.png",
+    "comparison": {
+      "label": "Rugbyball",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 38,
+    "text": "Lunge und Gehirn reifen weiter.",
+    "length_cm": 49.8,
+    "length_type": "SFL",
+    "weight_g": 3100,
+    "object_image": "object-ruler50.png",
+    "comparison": {
+      "label": "50-cm-Lineal",
+      "length_cm": 50,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 39,
+    "text": "Das Kind befindet sich in der Phase voller Reife.",
+    "length_cm": 50.7,
+    "length_type": "SFL",
+    "weight_g": 3300,
+    "object_image": "object-melon.png",
+    "comparison": {
+      "label": "Melone",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  },
+  {
+    "week": 40,
+    "text": "Der errechnete Geburtstermin ist erreicht.",
+    "length_cm": 51.2,
+    "length_type": "SFL",
+    "weight_g": 3500,
+    "object_image": "object-watermelon.png",
+    "comparison": {
+      "label": "Wassermelone",
+      "length_cm": null,
+      "note": "Nicht maßstabsgetreu; Größe teils nicht verifiziert"
+    }
+  }
+]

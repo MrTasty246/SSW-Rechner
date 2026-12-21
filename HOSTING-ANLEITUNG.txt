@@ -1,0 +1,14 @@
+SSW-Rechner v2.0 - Installation und Hosting
+
+1. ZIP vollständig entpacken.
+2. GitHub.com: Neues öffentliches Repository anlegen (z.B. ssw-rechner).
+3. Alle Dateien aus dem ZIP ins WURZELVERZEICHNIS des Repositorys hochladen, inklusive .nojekyll, sw.js, manifest.webmanifest, Icons und PNGs.
+4. Settings > Pages > Deploy from a branch > main / (root) > Save.
+5. HTTPS-URL aus Settings > Pages auf dem Smartphone öffnen.
+6. iPhone: Safari > Teilen > Zum Home-Bildschirm > Als Web-App öffnen > Hinzufügen.
+7. Android: Chrome > Menü > App installieren bzw. Zum Startbildschirm hinzufügen.
+8. Nach dem ersten vollständigen Laden im Netz Flugmodus testen. Externe medizinische Links bleiben offline nicht verfügbar.
+
+WICHTIG: GitHub Pages ist ÖFFENTLICH. Geheimhaltung des Links ist kein Zugriffsschutz. Keine privaten Daten ins Repository laden. Hosting kann IP-Adressen protokollieren. Medizinische Angaben nicht unabhängig freigegeben. Vor einer öffentlichen Bereitstellung rechtliche Angaben prüfen.
+
+Visual in this file was generated with Microsoft Copilot.
